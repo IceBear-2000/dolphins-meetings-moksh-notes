@@ -1,0 +1,15 @@
+# secrets
+.env*
+!.env.example
+
+# deps / build
+node_modules/
+.next/
+out/
+
+# local data
+*.db
+*.db-journal
+uploads/
+
+.DS_Store
