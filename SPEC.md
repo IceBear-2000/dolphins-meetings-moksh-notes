@@ -1,6 +1,6 @@
 # Dolphins Meetings — Moksh Notes · Spec v0.1 (draft)
 
-Status: draft 2026-10-15. Decisions marked **[OPEN]** need Moksh's answer before build.
+Status: draft 2026-10-15, updated 2026-10-15. **Build focus: audio file → director email.**
 
 ## 1. Goal
 
@@ -36,8 +36,8 @@ The app turns each meeting into:
 
 | Input | How | Speaker names | Cost |
 |---|---|---|---|
-| **A. Google Meet transcript** | Meet saves a Google Doc to Drive. The app pulls it from Drive (Moksh picks it). | Free. Each device's Meet name is attached. | Free |
-| **B. Audio/video file** | Meet recording from Drive, phone recording, any file. Sent to a cloud transcription service. | Speaker A/B/C labels, which then get named (see §5). | See §8 |
+| ~~A. Google Meet transcript~~ | **Dropped: Moksh's Meet has no Transcripts option.** | — | — |
+| **B. Audio/video file** (main path) | Upload any file, or use the **in-app recorder** (Chrome records the Meet tab's audio plus Moksh's mic). Sent to AssemblyAI. | Speaker A/B/C labels, which then get named (see §5). | See §8 |
 | **C. Text document** | .docx / .pdf / .txt, or pasted text describing a meeting. | From the text. | AI only |
 
 The form for every input asks for: **school** (pick one of the 4), **class/section(s)**, date, meeting type (students / monitors / teachers / other), optional attendees, and notes.
@@ -103,11 +103,11 @@ Moksh can change an issue's status. The next report flags recurring issues.
 | Part | Choice | Why |
 |---|---|---|
 | App | Next.js (TypeScript) + Tailwind | One codebase for Moksh's admin and the director pages |
-| Database / auth / files | Supabase (Postgres, Google login, Storage) | Free tier. Full-text search later. pgvector for voiceprints later |
+| Database / auth / files | Local first: Prisma + SQLite, so there's nothing to sign up for. Move to Supabase (Postgres, Google login, Storage) when the director button needs a public URL | Free tier |
 | Hosting | Vercel (free) | Always online for directors |
-| Transcription (input B) | **[OPEN]** AssemblyAI vs Groq Whisper. Behind one interface, so it can be swapped | See below |
-| Google | Drive API (Meet transcripts and recordings), Gmail API (send) | Free, uses Moksh's account |
-| AI analysis | Claude. **[OPEN]** which model | See below |
+| Transcription (input B) | **AssemblyAI** (decided) while the free credit lasts. Behind one interface, so Groq can be swapped in | See below |
+| Email | Gmail via an App Password (nodemailer). Gmail API OAuth is the fallback | Free, uses Moksh's account |
+| AI analysis | **Claude Sonnet 5.5** (decided) | About US$3/month |
 | PDF | react-pdf | Runs on Vercel |
 
 **Transcription options (USD per hour of audio):**
@@ -143,10 +143,8 @@ Moksh can change an issue's status. The next report flags recurring issues.
   - India's DPDP Act 2023 (needs parental consent for children's data).
 
   Assume consent until Moksh answers.
-- **[OPEN]** Does Moksh's Meet have **Transcripts**? Which Workspace plan is it?
-- **[OPEN]** Transcription: AssemblyAI or Groq.
-- **[OPEN]** Claude model.
-- **[OPEN]** Key team emails, and which schools Iti, Neha and Sageleen cover.
+- **[OPEN]** Does Meet have a **Recording** option? If not, the in-app recorder is the main way to capture meetings.
+- **[LATER]** Key team emails, and which schools Iti, Neha and Sageleen cover. Until then, reports go to the directors only, with no suggested recipients.
 
 ## 11. Phases
 
