@@ -12,7 +12,7 @@ Legend: ✅ = from official site/CBSE record · ⚠️ = sources conflict · �
 - ✅ Name: Dolphins Group of Schools. In education/welfare since 2004.
 - ✅ Managing body (Dolphins High School): **Gopinath Educational and Welfare Society**.
 - ✅ Self-described pioneer in Rajasthan of organised K-8 school chains.
-- ✅ Teachers are called **"Mother Dolphins"**.
+- ✅ Teachers are called **"Mother Dolphins"**, but only up to Grade 4 (confirmed by Moksh).
 - ✅ Has a **Franchise** programme and an "Associate Intranet", so some branches are probably franchised (associates).
 - ⚠️ Size: the site says **12 schools** in one place and **18 schools** on a branch page. Students: **~5,000** in one place, **4,000+ current (10,000+ served)** in another.
 
@@ -24,9 +24,23 @@ Legend: ✅ = from official site/CBSE record · ⚠️ = sources conflict · �
 | CA Deepika Manglani | Director; runs the weekly parenting sessions on YouTube | ✅ site |
 | Nidhi Bhatia | Chief Centre Head. Also listed with CBSE as Principal of Dolphins High School (MCA, BEd; 13 yrs admin, 5 yrs teaching) | ✅ site + CBSE |
 
-❓ Heads of departments / key team: names, roles, emails, which schools they cover.
+**Key team (confirmed by Moksh 2026-10-15)**
+
+| Name | Role / responsible for | Schools covered |
+|---|---|---|
+| Iti ma'am | Digital marketing | ❓ |
+| Neha Singh | Counsellor; Admissions | ❓ |
+| Sageleen ma'am | Vice Principal; discipline and school conduct | ❓ |
+| Devander sir | Principal, Chaksu centre | Chaksu |
+| Nidhi Bhatia | Chief Centre Head; Principal, Dolphins High School | ❓ |
+
+Reports go to **both** Jagdish Manglani and CA Deepika Manglani.
+
+❓ Emails for each key team member, and anyone else in the key team.
 
 ## 3. Schools / branches
+
+> **In scope for this app: only the 4 owned schools.** Pratap Nagar (Dolphins High School), Chaksu, Raja Park, Kanwar Nagar. All other branches are franchises: **ignore them completely**. (Confirmed by Moksh 2026-10-15.)
 
 **Dolphins High School (DHS)**, the flagship
 - ✅ Plot 14, Sector 28, Pratap Nagar, Jaipur 302033. 2-acre campus.
@@ -56,7 +70,7 @@ Legend: ✅ = from official site/CBSE record · ⚠️ = sources conflict · �
 - Directories also list Jaipur branches at Gayatri Nagar, JLN Marg, Kalwad Road, Bani Park, C Scheme, Niwaru Road (Salasar Vatika); **Jodhpur** (Sardarpura, Tilak Nagar/Bhadwasia Road); **Bhilwara** (Kota Road, R.K. Colony).
 - International schools are described as both "K-5 / K-8" and "Playgroup to VIII".
 
-❓ Current branch list, classes per branch, owned vs franchised, approximate students per branch, branch head names.
+❓ For the 4 owned schools: classes offered, approximate students, branch head names (Chaksu = Devander sir).
 
 ## 4. Academics
 
@@ -90,9 +104,9 @@ Legend: ✅ = from official site/CBSE record · ⚠️ = sources conflict · �
 
 ## 8. ❓ Moksh to fill
 
-1. Key team / HODs: name, role, email, schools covered.
-2. Directors who receive reports, and their emails.
-3. Current branch list, classes per branch, owned vs franchised.
+1. Key team emails, and which schools each person covers.
+2. Director emails (Jagdish + Deepika).
+3. Classes and approximate student numbers at the 4 owned schools.
 4. Class/section naming (e.g. 9A) and how the class monitor system works.
 5. Facilities per school: transport, canteen, labs, library, smart classes, sports.
 6. Known ongoing issues and past decisions.
